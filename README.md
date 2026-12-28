@@ -1,16 +1,23 @@
 ### Hi, I'm Kanishk 👋
 
-I build AI agents and automation pipelines that replace hours of manual work, mostly on real estate data. I care about the part after the demo: evals with real ground truth, tests that run in CI, and numbers I can defend.
+**AI engineer.** I build LLM agents and ML systems, and I measure them. My focus is the part after the demo: tool use and structured outputs that hold up on real data, evals with programmatic ground truth, prompt-injection tests, and CI that keeps every claim honest.
+
+**What I build**
+
+- **LLM agents and tool use:** Claude agents that query live systems through tools, chain lookups, and return schema-validated answers instead of free text
+- **Evaluation:** graders checked against perfect and degenerate answers before any paid run, prompt-injection cases, and per-case cost and latency
+- **Applied ML:** models judged on held-out data against simple baselines, with the result reported even when the simpler model wins
+- **Data automation:** messy exports in, validated outputs out, with tests proving the validator catches bad data
 
 **Featured work**
 
 | Project | What it shows |
 |---|---|
-| [**AI Deal Finder**](https://github.com/Kanishk7436/ai-deal-finder) | Multifamily sourcing app (FastAPI + React) with a **tool-using Claude analyst**: structured, schema-checked answers, grounding rules, and a 26-case eval with programmatic graders and prompt-injection tests |
-| [**AI Likely Seller**](https://github.com/Kanishk7436/ai-likely-seller) | Seller-propensity model (XGBoost + Streamlit) measured on held-out data against a rule-of-thumb baseline, with a cross-validated model comparison |
-| [**Rent Roll Cleaner**](https://github.com/Kanishk7436/rentroll-cleaner) | Turns multi-row property-management exports into clean workbooks, with a validator whose own tests prove it catches corrupted output |
-| [**RentCast Comp Intelligence**](https://github.com/Kanishk7436/rentcast-comps) | Flask console for AVM estimates, comps, listings and ZIP trends, with a keyless demo mode |
+| [**AI Deal Finder**](https://github.com/Kanishk7436/ai-deal-finder) | A full-stack app (FastAPI + React) with a **tool-using Claude analyst**: three read-only tools, structured output, grounding rules, and a 26-case eval with deterministic graders and prompt-injection tests |
+| [**AI Likely Seller**](https://github.com/Kanishk7436/ai-likely-seller) | A propensity model (XGBoost + Streamlit) measured on held-out data against a rule-of-thumb baseline, with a cross-validated comparison where logistic regression wins |
+| [**Rent Roll Cleaner**](https://github.com/Kanishk7436/rentroll-cleaner) | A data pipeline that turns multi-row exports into clean workbooks, plus a validator whose own tests prove it catches corrupted output |
+| [**RentCast Comp Intelligence**](https://github.com/Kanishk7436/rentcast-comps) | A Flask console over a third-party API, with a keyless demo mode so anyone can try it |
 
-**Stack:** Python · Claude API (tool use, structured outputs, evals) · FastAPI · Flask · Streamlit · React · pandas · scikit-learn · XGBoost · SQLAlchemy · GitHub Actions
+**Stack:** Python · Claude API (agents, tool use, structured outputs) · LLM evals · FastAPI · Flask · Streamlit · React · pandas · scikit-learn · XGBoost · SQLAlchemy · pytest · GitHub Actions
 
-[LinkedIn](https://linkedin.com/in/kanishkgohil) · [GitHub](https://github.com/Kanishk7436)
+**Open to AI Engineer roles.** [LinkedIn](https://linkedin.com/in/kanishkgohil) · [GitHub](https://github.com/Kanishk7436)
