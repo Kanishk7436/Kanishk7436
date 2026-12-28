@@ -1,4 +1,4 @@
-### Hi, I'm Kanishk 👋
+### Hi, I'm Kanishk 
 
 **AI engineer.** I learn how a team really runs its work, find the hours that go into repetitive steps, and hand those steps to AI agents the team can trust. Then I measure them. My focus is the part after the demo: tool use and structured outputs that hold up on real data, guardrails enforced in code, evals with programmatic ground truth, prompt-injection tests, and CI that keeps every claim honest.
 
